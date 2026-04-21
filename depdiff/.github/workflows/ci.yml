@@ -1,0 +1,77 @@
+name: DepDiff CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  # ── 1. Run DepDiff on the repo's own dependency changes ──────────────────
+  depdiff-security-gate:
+    name: Supply Chain Security Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2   # need previous commit to compare
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install DepDiff
+        run: pip install pytest pytest-cov
+
+      - name: Extract previous requirements.txt
+        run: |
+          git show HEAD~1:requirements.txt > /tmp/requirements_old.txt 2>/dev/null || \
+          cp requirements.txt /tmp/requirements_old.txt
+
+      - name: Run DepDiff security check
+        run: |
+          python cli.py /tmp/requirements_old.txt requirements.txt \
+            --json depdiff-report.json \
+            --fail-on high
+        continue-on-error: true   # don't block CI, but upload report
+
+      - name: Upload security report
+        uses: actions/upload-artifact@v4
+        with:
+          name: depdiff-security-report
+          path: depdiff-report.json
+
+  # ── 2. Run test suite ─────────────────────────────────────────────────────
+  test:
+    name: Test Suite (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest pytest-cov
+
+      - name: Run tests with coverage
+        run: |
+          pytest tests/ -v \
+            --cov=depdiff \
+            --cov-report=term-missing \
+            --cov-report=xml
+
+      - name: Upload coverage
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-py${{ matrix.python-version }}
+          path: coverage.xml

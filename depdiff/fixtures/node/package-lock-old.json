@@ -1,0 +1,31 @@
+{
+  "name": "example-app",
+  "version": "1.0.0",
+  "lockfileVersion": 2,
+  "packages": {
+    "": {
+      "name": "example-app",
+      "version": "1.0.0"
+    },
+    "node_modules/lodash": {
+      "version": "4.17.19",
+      "resolved": "https://registry.npmjs.org/lodash/-/lodash-4.17.19.tgz",
+      "integrity": "sha512-JNvd8XER9GQX0v2qaeFdCovBBD7AFQhe7z6/u9Z6Dqso8J5Pl95wTZLaBa4EEVqZh/o6JmzfIHFpq7OckXR1A=="
+    },
+    "node_modules/express": {
+      "version": "4.17.1",
+      "resolved": "https://registry.npmjs.org/express/-/express-4.17.1.tgz",
+      "integrity": "sha512-mHJ9O79RqluphRrcw2X/GTh3k9tVv8YcoyY4Kkh4WDMUYKRZUq0h1o0w2rrrxBqM7VoeUVqgb27xlEMXTnYt4=="
+    },
+    "node_modules/axios": {
+      "version": "0.21.1",
+      "resolved": "https://registry.npmjs.org/axios/-/axios-0.21.1.tgz",
+      "integrity": "sha512-dKQiRHxGD9l19Q6fSDtqjjhtge3l6pA+VNBmPMB/AGPxA1TrwIRDGr0TJSbOo9/Fclq3P2A8Zx6Ij+/JCFkQ=="
+    },
+    "node_modules/moment": {
+      "version": "2.29.1",
+      "resolved": "https://registry.npmjs.org/moment/-/moment-2.29.1.tgz",
+      "integrity": "sha512-kHmoybcPV8Sqy59DwNDY3Jefr64lK/by/da0VkxbeEmDTuqx7iJ9GgKHn4lCB6jTMo8PqC4AlWR3a4JNuRmGQ=="
+    }
+  }
+}

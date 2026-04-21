@@ -1,0 +1,450 @@
+{
+  "generated_at": "2026-04-19T10:50:17.780202+00:00",
+  "old_snapshot": "fixtures\\python\\requirements_old.txt",
+  "new_snapshot": "fixtures\\python\\requirements_new.txt",
+  "summary": {
+    "total_changed": 7,
+    "critical": 2,
+    "high": 5,
+    "medium": 0,
+    "low": 0
+  },
+  "findings": [
+    {
+      "package": "cryptography",
+      "ecosystem": "python",
+      "change": "downgraded",
+      "risk_level": "CRITICAL",
+      "risk_score": 100,
+      "reasons": [
+        "Version downgraded 38.0.1 → 3.4.6 — may re-introduce known vulnerabilities",
+        "12 known CVE(s) found in this version",
+        "  → GHSA-3ww4-gg4f-jr7f: No summary available",
+        "  → GHSA-5cpq-8wj7-hf2v: No summary available",
+        "  → GHSA-9v9h-cgj8-h64p: No summary available"
+      ],
+      "typosquat_candidates": [],
+      "vulnerabilities": [
+        {
+          "id": "GHSA-3ww4-gg4f-jr7f",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-5cpq-8wj7-hf2v",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-9v9h-cgj8-h64p",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-jfhm-5ghh-2f97",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-jm77-qphf-c4w8",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-m959-cc7f-wv43",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-r6ph-v2qm-q3c2",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-v8gr-m533-ghj9",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-w7pp-m8wf-vj6r",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-x4qr-2fvf-3mr5",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2023-11",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2023-254",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        }
+      ],
+      "old_version": "38.0.1",
+      "new_version": "3.4.6"
+    },
+    {
+      "package": "pilow",
+      "ecosystem": "python",
+      "change": "added",
+      "risk_level": "CRITICAL",
+      "risk_score": 80,
+      "reasons": [
+        "New dependency introduced",
+        "Possible typosquatting — similar names: pillow",
+        "No integrity hash present"
+      ],
+      "typosquat_candidates": [
+        "pillow"
+      ],
+      "vulnerabilities": [],
+      "old_version": null,
+      "new_version": "1.0.0"
+    },
+    {
+      "package": "requests",
+      "ecosystem": "python",
+      "change": "upgraded",
+      "risk_level": "HIGH",
+      "risk_score": 70,
+      "reasons": [
+        "Version updated 2.28.0 → 2.31.0",
+        "No integrity hash in new version",
+        "3 known CVE(s) found in this version",
+        "  → GHSA-9hjg-9r4m-mvj7: No summary available",
+        "  → GHSA-9wx4-h78v-vm56: No summary available",
+        "  → GHSA-gc5v-m9x4-r6x2: No summary available"
+      ],
+      "typosquat_candidates": [],
+      "vulnerabilities": [
+        {
+          "id": "GHSA-9hjg-9r4m-mvj7",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-9wx4-h78v-vm56",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-gc5v-m9x4-r6x2",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        }
+      ],
+      "old_version": "2.28.0",
+      "new_version": "2.31.0"
+    },
+    {
+      "package": "setuptools",
+      "ecosystem": "python",
+      "change": "upgraded",
+      "risk_level": "HIGH",
+      "risk_score": 70,
+      "reasons": [
+        "Version updated 65.3.0 → 68.0.0",
+        "No integrity hash in new version",
+        "3 known CVE(s) found in this version",
+        "  → GHSA-5rjg-fvgr-3xxf: No summary available",
+        "  → GHSA-cx63-2mw6-8hw5: No summary available",
+        "  → PYSEC-2025-49: No summary available"
+      ],
+      "typosquat_candidates": [],
+      "vulnerabilities": [
+        {
+          "id": "GHSA-5rjg-fvgr-3xxf",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-cx63-2mw6-8hw5",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2025-49",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        }
+      ],
+      "old_version": "65.3.0",
+      "new_version": "68.0.0"
+    },
+    {
+      "package": "django",
+      "ecosystem": "python",
+      "change": "removed",
+      "risk_level": "HIGH",
+      "risk_score": 70,
+      "reasons": [
+        "Package removed — verify intentional removal",
+        "25 known CVE(s) found in this version",
+        "  → GHSA-2hrw-hx67-34x6: No summary available",
+        "  → GHSA-6w2r-r2m5-xq5w: No summary available",
+        "  → GHSA-7h4p-27mh-hmrw: No summary available"
+      ],
+      "typosquat_candidates": [],
+      "vulnerabilities": [
+        {
+          "id": "GHSA-2hrw-hx67-34x6",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-6w2r-r2m5-xq5w",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-7h4p-27mh-hmrw",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-7xr5-9hcq-chf9",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-frmv-pr5f-9mcr",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-h8gc-pgj2-vjm3",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-jh3w-4vvf-mjgr",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-q2jf-h9jm-m7p4",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-qmf9-6jqf-j8fq",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-qrw5-5h28-6cmg",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-qw25-v68c-qjf3",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-r3xc-prgr-mg9p",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-rrqc-c2jx-6jgv",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-vm8q-m57g-pff3",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "GHSA-xxj9-f6rv-m3x4",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2022-304",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2023-100",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2023-12",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2023-13",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2023-222",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2023-225",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2023-226",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2023-61",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2024-28",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        },
+        {
+          "id": "PYSEC-2024-47",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        }
+      ],
+      "old_version": "3.2.15",
+      "new_version": null
+    },
+    {
+      "package": "numpy",
+      "ecosystem": "python",
+      "change": "downgraded",
+      "risk_level": "HIGH",
+      "risk_score": 65,
+      "reasons": [
+        "Version downgraded 1.23.4 → 1.21.0 — may re-introduce known vulnerabilities",
+        "1 known CVE(s) found in this version",
+        "  → GHSA-fpfv-jqm9-f5jm: No summary available"
+      ],
+      "typosquat_candidates": [],
+      "vulnerabilities": [
+        {
+          "id": "GHSA-fpfv-jqm9-f5jm",
+          "summary": "No summary available",
+          "severity": null,
+          "fixed_in": null,
+          "aliases": []
+        }
+      ],
+      "old_version": "1.23.4",
+      "new_version": "1.21.0"
+    },
+    {
+      "package": "colorlog",
+      "ecosystem": "python",
+      "change": "added",
+      "risk_level": "HIGH",
+      "risk_score": 50,
+      "reasons": [
+        "New dependency introduced",
+        "No integrity hash present"
+      ],
+      "typosquat_candidates": [],
+      "vulnerabilities": [],
+      "old_version": null,
+      "new_version": "6.7.0"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# requirements.txt – NEW snapshot (contains multiple risk scenarios)
+
+# SCENARIO 1: Normal upgrade
+requests==2.31.0
+
+# SCENARIO 2: Hash changed on same version (tamper simulation)
+flask==2.2.2 --hash=sha256:aabbccddeeff00112233445566778899aabbccddeeff00112233445566778899
+
+# SCENARIO 3: Version downgrade (suspicious – may reintroduce CVE)
+numpy==1.21.0
+
+# SCENARIO 4: Removed package (django dropped)
+# django==3.2.15  <-- intentionally removed
+
+# SCENARIO 5: Known vulnerable package kept
+pyyaml==5.4.1
+
+# SCENARIO 6: New package added (typosquat simulation: "pilow" vs "pillow")
+pillow==9.2.0
+pilow==1.0.0
+
+# SCENARIO 7: setuptools upgraded
+setuptools==68.0.0
+
+# SCENARIO 8: New package added without hash
+colorlog==6.7.0
+
+# SCENARIO 9: cryptography with known historical vulnerability
+cryptography==3.4.6

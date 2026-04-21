@@ -1,0 +1,24 @@
+repos:
+  - repo: local
+    hooks:
+      - id: depdiff-security-check
+        name: DepDiff – Dependency Security Check
+        language: python
+        entry: python cli.py
+        args:
+          - fixtures/python/requirements_old.txt  # baseline — update to your stable snapshot
+          - requirements.txt
+          - --no-vuln          # offline mode for pre-commit speed
+          - --fail-on
+          - high
+        files: ^(requirements.*\.txt|poetry\.lock|package-lock\.json)$
+        pass_filenames: false
+        additional_dependencies: []
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.5.0
+    hooks:
+      - id: check-json
+      - id: check-yaml
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
